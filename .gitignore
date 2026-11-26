@@ -1,0 +1,28 @@
+# Gradle & Android
+.gradle/
+build/
+**/build/
+**/.cxx/
+local.properties
+*.iml
+.idea/
+captures/
+.navigation/
+output.json
+
+# Keystores & secrets
+*.jks
+*.keystore
+
+# Built artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Native prebuilts (rebuilt via native/build_libvpx.sh)
+native/prebuilt/
+
+# OS
+.DS_Store
+Thumbs.db
